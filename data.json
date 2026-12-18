@@ -1,13 +1,9 @@
 {
-  "generated_at": "2026-12-17T13:39:04.607073Z",
-  "generated_date": "2026-12-17",
+  "generated_at": "2026-12-18T13:12:36.170485Z",
+  "generated_date": "2026-12-18",
   "indicators": {
     "move": {
       "series": [
-        {
-          "date": "2026-09-15",
-          "value": 83.71
-        },
         {
           "date": "2026-09-16",
           "value": 80.73
@@ -259,22 +255,22 @@
         {
           "date": "2026-12-16",
           "value": 86.56
+        },
+        {
+          "date": "2026-12-17",
+          "value": 87.84
         }
       ],
-      "latest": 86.56,
-      "prev": 92.6,
-      "change": -6.04,
-      "as_of": "2026-12-16",
+      "latest": 87.84,
+      "prev": 86.56,
+      "change": 1.28,
+      "as_of": "2026-12-17",
       "status": "ok",
       "source": "Yahoo Finance (^MOVE)",
       "note": ""
     },
     "vix": {
       "series": [
-        {
-          "date": "2026-09-15",
-          "value": 17.2
-        },
         {
           "date": "2026-09-16",
           "value": 17.71
@@ -541,23 +537,23 @@
         },
         {
           "date": "2026-12-17",
-          "value": 22.05
+          "value": 20.38
+        },
+        {
+          "date": "2026-12-18",
+          "value": 20.74
         }
       ],
-      "latest": 22.05,
-      "prev": 23.77,
-      "change": -1.72,
-      "as_of": "2026-12-17",
+      "latest": 20.74,
+      "prev": 20.38,
+      "change": 0.36,
+      "as_of": "2026-12-18",
       "status": "ok",
       "source": "Yahoo Finance (^VIX)",
       "note": ""
     },
     "gvz": {
       "series": [
-        {
-          "date": "2026-09-15",
-          "value": 26.9
-        },
         {
           "date": "2026-09-16",
           "value": 26.55
@@ -817,22 +813,22 @@
         {
           "date": "2026-12-16",
           "value": 29.34
+        },
+        {
+          "date": "2026-12-17",
+          "value": 27.65
         }
       ],
-      "latest": 29.34,
-      "prev": 29.15,
-      "change": 0.19,
-      "as_of": "2026-12-16",
+      "latest": 27.65,
+      "prev": 29.34,
+      "change": -1.69,
+      "as_of": "2026-12-17",
       "status": "ok",
       "source": "Yahoo Finance (^GVZ)",
       "note": ""
     },
     "hyg": {
       "series": [
-        {
-          "date": "2026-09-15",
-          "value": 77.23
-        },
         {
           "date": "2026-09-16",
           "value": 77.27
@@ -1092,22 +1088,22 @@
         {
           "date": "2026-12-16",
           "value": 76.08
+        },
+        {
+          "date": "2026-12-17",
+          "value": 76.26
         }
       ],
-      "latest": 76.08,
-      "prev": 76.07,
-      "change": 0.01,
-      "as_of": "2026-12-16",
+      "latest": 76.26,
+      "prev": 76.08,
+      "change": 0.18,
+      "as_of": "2026-12-17",
       "status": "ok",
       "source": "Yahoo Finance (HYG)",
       "note": ""
     },
     "gldtlt": {
       "series": [
-        {
-          "date": "2026-09-15",
-          "value": 4.944
-        },
         {
           "date": "2026-09-16",
           "value": 4.903
@@ -1367,22 +1363,22 @@
         {
           "date": "2026-12-16",
           "value": 4.104
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.209
         }
       ],
-      "latest": 4.104,
-      "prev": 4.119,
-      "change": -0.015,
-      "as_of": "2026-12-16",
+      "latest": 4.209,
+      "prev": 4.104,
+      "change": 0.105,
+      "as_of": "2026-12-17",
       "status": "ok",
       "source": "Yahoo Finance (GLD/TLT ratio)",
       "note": ""
     },
     "dxy": {
       "series": [
-        {
-          "date": "2026-09-15",
-          "value": 118.88
-        },
         {
           "date": "2026-09-16",
           "value": 118.92
@@ -1733,10 +1729,6 @@
     "spread": {
       "series": [
         {
-          "date": "2026-09-15",
-          "value": 0.33
-        },
-        {
           "date": "2026-09-16",
           "value": 0.27
         },
@@ -1987,22 +1979,22 @@
         {
           "date": "2026-12-16",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.18
         }
       ],
-      "latest": 0.19,
-      "prev": 0.17,
-      "change": 0.02,
-      "as_of": "2026-12-16",
+      "latest": 0.18,
+      "prev": 0.19,
+      "change": -0.01,
+      "as_of": "2026-12-17",
       "status": "ok",
       "source": "FRED (T10Y2Y)",
       "note": ""
     },
     "brent": {
       "series": [
-        {
-          "date": "2026-09-15",
-          "value": 130.8
-        },
         {
           "date": "2026-09-16",
           "value": 127.84
