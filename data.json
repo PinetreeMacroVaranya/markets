@@ -1,13 +1,9 @@
 {
-  "generated_at": "2026-12-31T14:49:10.614462Z",
-  "generated_date": "2026-12-31",
+  "generated_at": "2027-01-01T15:15:43.173361Z",
+  "generated_date": "2027-01-01",
   "indicators": {
     "move": {
       "series": [
-        {
-          "date": "2026-09-29",
-          "value": 106.6
-        },
         {
           "date": "2026-09-30",
           "value": 110.45
@@ -258,12 +254,12 @@
         },
         {
           "date": "2026-12-31",
-          "value": 93.44
+          "value": 100.29
         }
       ],
-      "latest": 93.44,
+      "latest": 100.29,
       "prev": 88.64,
-      "change": 4.8,
+      "change": 11.65,
       "as_of": "2026-12-31",
       "status": "ok",
       "source": "Yahoo Finance (^MOVE)",
@@ -271,10 +267,6 @@
     },
     "vix": {
       "series": [
-        {
-          "date": "2026-09-29",
-          "value": 16.04
-        },
         {
           "date": "2026-09-30",
           "value": 16.34
@@ -537,12 +529,12 @@
         },
         {
           "date": "2026-12-31",
-          "value": 17.74
+          "value": 17.69
         }
       ],
-      "latest": 17.74,
+      "latest": 17.69,
       "prev": 16.82,
-      "change": 0.92,
+      "change": 0.87,
       "as_of": "2026-12-31",
       "status": "ok",
       "source": "Yahoo Finance (^VIX)",
@@ -550,10 +542,6 @@
     },
     "gvz": {
       "series": [
-        {
-          "date": "2026-09-29",
-          "value": 24.37
-        },
         {
           "date": "2026-09-30",
           "value": 23.74
@@ -812,12 +800,12 @@
         },
         {
           "date": "2026-12-31",
-          "value": 28.09
+          "value": 28.37
         }
       ],
-      "latest": 28.09,
+      "latest": 28.37,
       "prev": 27.18,
-      "change": 0.91,
+      "change": 1.19,
       "as_of": "2026-12-31",
       "status": "ok",
       "source": "Yahoo Finance (^GVZ)",
@@ -825,10 +813,6 @@
     },
     "hyg": {
       "series": [
-        {
-          "date": "2026-09-29",
-          "value": 75.8
-        },
         {
           "date": "2026-09-30",
           "value": 75.66
@@ -1087,12 +1071,12 @@
         },
         {
           "date": "2026-12-31",
-          "value": 75.85
+          "value": 75.58
         }
       ],
-      "latest": 75.85,
+      "latest": 75.58,
       "prev": 76.08,
-      "change": -0.23,
+      "change": -0.5,
       "as_of": "2026-12-31",
       "status": "ok",
       "source": "Yahoo Finance (HYG)",
@@ -1100,10 +1084,6 @@
     },
     "gldtlt": {
       "series": [
-        {
-          "date": "2026-09-29",
-          "value": 4.975
-        },
         {
           "date": "2026-09-30",
           "value": 4.977
@@ -1362,12 +1342,12 @@
         },
         {
           "date": "2026-12-31",
-          "value": 4.194
+          "value": 4.202
         }
       ],
-      "latest": 4.194,
+      "latest": 4.202,
       "prev": 4.07,
-      "change": 0.124,
+      "change": 0.132,
       "as_of": "2026-12-31",
       "status": "ok",
       "source": "Yahoo Finance (GLD/TLT ratio)",
@@ -1375,10 +1355,6 @@
     },
     "dxy": {
       "series": [
-        {
-          "date": "2026-09-29",
-          "value": 121.03
-        },
         {
           "date": "2026-09-30",
           "value": 120.97
@@ -1725,10 +1701,6 @@
     "spread": {
       "series": [
         {
-          "date": "2026-09-29",
-          "value": 0.37
-        },
-        {
           "date": "2026-09-30",
           "value": 0.41
         },
@@ -1975,22 +1947,22 @@
         {
           "date": "2026-12-30",
           "value": 0.23
+        },
+        {
+          "date": "2026-12-31",
+          "value": 0.23
         }
       ],
       "latest": 0.23,
-      "prev": 0.22,
-      "change": 0.01,
-      "as_of": "2026-12-30",
+      "prev": 0.23,
+      "change": 0.0,
+      "as_of": "2026-12-31",
       "status": "ok",
       "source": "FRED (T10Y2Y)",
       "note": ""
     },
     "brent": {
       "series": [
-        {
-          "date": "2026-09-29",
-          "value": 113.96
-        },
         {
           "date": "2026-09-30",
           "value": 115.91

@@ -1,24 +1,6 @@
 {
   "months": [
     {
-      "label": "28-Feb-26",
-      "date": "2026-02-28",
-      "values": {
-        "move": 73.38,
-        "dxy": 107.82,
-        "jgb": 2.12,
-        "nfci": -0.52,
-        "gldtlt": 5.344,
-        "spread": 0.59,
-        "vix": 19.86,
-        "brent": 71.32,
-        "buffett": 216.6,
-        "hyg": 80.33,
-        "gvz": 33.23,
-        "fg": 38
-      }
-    },
-    {
       "label": "31-Mar-26",
       "date": "2026-03-31",
       "values": {
@@ -105,6 +87,24 @@
         "buffett": null,
         "hyg": 76.62,
         "gvz": 23.81,
+        "fg": null
+      }
+    },
+    {
+      "label": "31-Dec-26",
+      "date": "2026-12-31",
+      "values": {
+        "move": 100.29,
+        "dxy": 125.37,
+        "jgb": 2.64,
+        "nfci": -0.46,
+        "gldtlt": 4.202,
+        "spread": 0.23,
+        "vix": 17.69,
+        "brent": 88.09,
+        "buffett": null,
+        "hyg": 75.58,
+        "gvz": 28.37,
         "fg": null
       }
     }
